@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/325wqzt22tha3.css","style"]
+:HL["/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2rww4o8oz6vy-.css","style"]
+:HL["/logo.png","image"]
+:HL["/phone.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"oRoHevMQ2O1dLy4N4z-j0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
